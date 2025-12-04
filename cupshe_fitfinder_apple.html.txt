@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CUPSHE 信心量尺：你的专属苹果型身型结果</title>
+    <style>
+        /* 基础重置与排版 */
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.6; color: #333; margin: 0; padding: 20px; background-color: #f7f7f7; }
+        .container { max-width: 700px; margin: 0 auto; background-color: #ffffff; padding: 30px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); }
+        h1 { color: #1e88e5; text-align: center; font-size: 28px; margin-bottom: 20px; }
+        h2 { color: #ff6f61; text-align: center; border-bottom: 2px solid #ff6f61; padding-bottom: 10px; margin-top: 30px; }
+        h3 { color: #555; margin-top: 25px; }
+        blockquote { border-left: 5px solid #ff9a85; background-color: #fff3f2; padding: 15px 20px; margin: 20px 0; font-style: italic; color: #666; }
+        /* 表格样式 */
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #eee; }
+        th { background-color: #f4f4f4; color: #333; font-weight: bold; }
+        /* 按钮样式 */
+        .cta-button { display: block; width: 80%; margin: 30px auto; padding: 15px; background-color: #ff6f61; color: white; text-align: center; text-decoration: none; border-radius: 8px; font-size: 18px; font-weight: bold; transition: background-color 0.3s; }
+        .cta-button:hover { background-color: #e55a4d; }
+        /* 承诺区样式 */
+        .promise { border: 2px dashed #a0d2eb; padding: 20px; background-color: #e6f7ff; border-radius: 8px; margin-top: 30px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🏖️ CUPSHE 信心量尺 (Fit Finder) 专属结果页</h1>
+    <h2 style="color: #4CAF50;">👏 恭喜！你的身型是：【苹果型 (Apple Shape)】</h2>
+
+    <blockquote>
+        **致亲爱的你：** 你的自信光芒源自你的独特。**苹果型身材**意味着你的**肩部线条优美**，**四肢纤细修长**，这是天生的优势！中年带来的腰腹变化，只是让你更有故事。<br>
+        Cupshe 相信，最美的泳衣永远是能让你**舒适、自由**的那一件。这一次，让我们的泳衣来为你工作！
+    </blockquote>
+    
+    <h3>🌟 你的身体语言：自信闪耀的焦点</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>你的优势 (Your Strength)</th>
+                <th>造型目标 (Mission)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>优美肩颈与美腿</td>
+                <td>强调胸部以上的线条，拉长身形。</td>
+            </tr>
+            <tr>
+                <td>圆润的腰腹曲线</td>
+                <td>巧妙地分散视觉焦点，创造优雅的腰部线条。</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>✨ Cupshe 造型师推荐：为你量身打造的显瘦秘密</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>推荐趋势 (Trending Feature)</th>
+                <th>穿搭理由 (Why It Works for You)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>**1. 腹部褶皱连体衣**</td>
+                <td>褶皱（Ruched）是苹果型身材的“魔法滤镜”。它能巧妙地**分散视线**，在视觉上拉平腹部曲线。</td>
+            </tr>
+            <tr>
+                <td>**2. 高腰 Tankini 或 三件套**</td>
+                <td>Tankini 提供连体衣的遮盖效果，同时方便穿脱。高腰设计则能提供必要的**收腹支持**。</td>
+            </tr>
+            <tr>
+                <td>**3. 侧面战略性镂空**</td>
+                <td>镂空设计在视觉上为你“收窄”腰部，制造出优雅的沙漏错觉。</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="promise">
+        <h3>💖 Cupshe 的承诺：为你提供不费力的自信</h3>
+        <p><strong>请放心！</strong> 我们推荐的所有款式，都内置了**强力塑形网布**或**舒适的支撑内衬**。让您在海边无需费力收腹，也能自信地享受每一次阳光和海浪。</p>
+    </div>
+
+    <div style="text-align: center; margin-top: 30px;">
+        <img src="[Apple_Shape_Model_Image_Placeholder.jpg]" alt="适合苹果型身材的Cupshe泳衣" style="max-width: 100%; height: auto; border-radius: 8px;">
+    </div>
+
+    <a href="[苹果型专属推荐页面链接]" class="cta-button">
+        🛍️ 立即解锁「苹果型」专属泳衣精选系列
+    </a>
+    
+    <a href="[轻度塑形系列链接]" class="cta-button" style="background-color: #66cdaa; width: 60%; font-size: 16px;">
+        探索「轻度塑形」系列，加倍安心 →
+    </a>
+
+</div>
+
+</body>
+</html>
